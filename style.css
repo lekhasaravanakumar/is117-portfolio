@@ -493,3 +493,12 @@ footer { min-height:90px; padding:20px 7.5%; display:flex; align-items:center; j
   .buildab-page .project-card,
   .buildab-page .buildab-process > div { padding: 22px; }
 }
+
+
+/* Highlight only the two decision notes in the Build A/B comparison. */
+.buildab-page .buildab-checks > p.buildab-note {
+  max-width: 900px;
+  padding: 18px 20px;
+  background: #c2f36b0c;
+  border-left: 2px solid var(--lime);
+}

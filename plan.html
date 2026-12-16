@@ -31,7 +31,12 @@
       <h2>Who is this portfolio for?</h2>
       <p><strong>Target role:</strong> Cybersecurity Analyst.</p>
       <p><strong>Main reader:</strong> A hiring manager or internship recruiter looking for students interested in cybersecurity.</p>
-      <p><strong>Goal:</strong> Help the reader understand my interests, view my coursework projects, open the code, and find my professional profiles and resume.</p>
+      <p><strong>Goal:</strong> Help the reader understand my interests, view coursework projects, open the source code, and find my résumé and professional profiles.</p>
+      <p><strong>How a hiring manager can find evidence (two paths):</strong></p>
+      <ol>
+        <li><strong>Portfolio path:</strong> Open the homepage, go to Projects &amp; exploration, choose a project, and use its live-project link or source-code link when available.</li>
+        <li><strong>Résumé/profile path:</strong> Open the résumé PDF from the homepage, then use the GitHub and LinkedIn links to view my public work and professional information.</li>
+      </ol>
     </section>
 
     <section class="section">
@@ -48,7 +53,7 @@
         </article>
       </div>
       <p><strong>Choice:</strong> Projects First. The main reader is a recruiter, so I want the projects and evidence to be easy to find. The About section will still explain my interest in cybersecurity.</p>
-      <p><strong>Visual direction:</strong> Keep the current warm ivory background, deep purple text, and pink, orange, and teal accents. Use clear headings, readable text, and consistent project cards so the site feels creative but organized.</p>
+      <p><strong>Visual direction:</strong> The current portfolio uses a dark graphite background, deep green-gray panels, light text, and electric lime accents. Manrope is used for the main text and DM Mono for small technical labels. The security-inspired network graphic and structured project cards support the Cybersecurity Analyst goal by making the site feel focused, technical, and organized.</p>
     </section>
 
     <section class="section">
@@ -66,8 +71,8 @@
           <p><a href="https://svelte.dev/docs/kit/adapter-static">Official SvelteKit static generation documentation</a></p>
         </article>
       </div>
-      <p><strong>Planned choice:</strong> Next.js because it uses React, which connects to the documentary and the component concepts in this assignment. Its static export supports static hosting. My current portfolio is still built with HTML and CSS, so this is a planned direction and not a claim that I have rebuilt it in Next.js.</p>
-      <p><strong>Other tools:</strong> GitHub for source code and version history, and GitHub Pages for hosting.</p>
+      <p><strong>Comparison and decision:</strong> Next.js uses React components and supports static export. SvelteKit uses Svelte and can also generate static files. Both could support a portfolio, but they add a framework and build process. For this project, I chose plain HTML, CSS, and JavaScript because the site is a small, mostly informational portfolio and the current tools let me build and publish it without adding framework complexity. I can still apply the React ideas from the documentary when thinking about reusable page sections. I have not rebuilt this site in Next.js or SvelteKit.</p>
+      <p><strong>Tools actually used:</strong> HTML, CSS, and JavaScript for the site; GitHub for source code and version history; GitHub Pages for hosting; and a browser for checking the live pages and responsive layout.</p>
       <p><strong>Build first:</strong> Make sure the homepage introduces my cybersecurity interests and that both project stories have working links to their live sites and source code.</p>
       <p><strong>Save for later:</strong> Add optional animations or extra visual effects only after the main links, project information, and mobile layout work correctly.</p>
     </section>
@@ -99,7 +104,7 @@
       <article class="project-card">
         <h3>Story 3: Understand the group project</h3>
         <p>As a hiring manager, I want to understand the student's contribution to the group project.</p>
-        <p><strong>Check:</strong> Find the group project description, my actual contribution, and the group repository. Label unfinished work as in progress.</p>
+        <p><strong>Check:</strong> Find the group project description, my actual contribution, and the shared group repository. Label unfinished work as in progress and do not present an individual project as group work.</p>
         <p><strong>Group project status:</strong> I am completing this work individually until the instructor assigns a group. Once a group is assigned, I will add the actual group project name, my contribution, the shared repository link, and a link to the project evidence. I will not use one of my individual repositories as a group repository.</p>
       </article>
       <article class="project-card">
@@ -107,8 +112,8 @@
         <p>As a hiring manager, I want to find the student's resume and professional profiles.</p>
         <p><strong>Check:</strong> Open the resume and confirm that the GitHub and LinkedIn links lead to the real profiles.</p>
         <p><a href="https://github.com/lekhasaravanakumar">GitHub profile</a> | <a href="https://www.linkedin.com/in/lekhasaravanakumar/">LinkedIn profile</a> | <a href="https://github.com/lekhasaravanakumar/is117-portfolio">Portfolio source repository</a></p>
-        <p><strong>Resume:</strong> The resume content is updated with my NJIT Bachelor of Science in Enterprise AI, expected May 2030, relevant coursework, previous programs and experience, academic projects, NJIT club memberships and volunteering, certifications, and technical skills. Add a downloadable PDF to the portfolio once the final resume document is exported, then test that the link opens correctly.</p>
-        <p><strong>Contact:</strong> Add a professional contact method after choosing which contact details are appropriate to make public.</p>
+        <p><strong>Résumé:</strong> The PDF file <code>resume.pdf</code> is already in this repository, and the homepage has two links to it. The résumé includes my NJIT education and the experience, projects, involvement, certifications, and skills I chose to include. The remaining check is to open both résumé links on the published site and confirm that the PDF loads.</p>
+        <p><strong>Contact:</strong> The homepage currently links to my public GitHub profile, LinkedIn profile, and NJIT email address. I will keep private contact details, such as a home address or personal phone number, off the public site.</p>
       </article>
       <article class="project-card">
         <h3>Story 5: Use the portfolio on a phone</h3>
@@ -130,7 +135,7 @@
         <li>Error recovery: if a visitor follows a broken project link, provide a clear way back to the portfolio homepage. For any future form, show a clear message when required information is missing.</li>
         <li>Link check: open every project, repository, resume, GitHub, and LinkedIn link.</li>
       </ul>
-      <p><strong>One measure:</strong> Ask a classmate to find a project and open its code without help. Record whether they succeed, how long it takes, and where they hesitate. No analytics tool is needed for this planned check.</p>
+      <p><strong>One measure:</strong> Ask a classmate to find a project and open its code without help. Record whether they succeed, how long it takes, and where they hesitate. I can use a stopwatch and a short notes document; no visitor-tracking tool or collection of personal information is needed. This is a planned usability check, not a result I have already measured.</p>
       <p><strong>Sharing:</strong> Use LinkedIn as the planned sharing channel after the portfolio is ready. Draft a short post that introduces the portfolio and links to the project evidence. The page title and description should clearly identify it as my IS117 cybersecurity-focused portfolio. I will check the link preview before sharing.</p>
     </section>
 
@@ -140,12 +145,17 @@
       <ul>
         <li>React documentary reviewed. I added the documentary takeaway and connected components and state to my own projects.</li>
         <li>When a group is assigned, add the real group project name, my specific contribution, and the shared repository link.</li>
-        <li>Prepare a readable resume file and choose a professional contact method.</li>
+        <li>Résumé and contact links are now included on the homepage. Still verify that the published résumé PDF, GitHub, LinkedIn, and email links work as expected.</li>
         <li>GitHub feedback check: I reviewed the open Midnight Arcade pull request #6. It is still a draft and has no reviewer comments or inline review threads, so there is no feedback to accept or decline yet. Peer testing is still pending.</li>
-        <li>Classmate walkthrough is still pending. Ask a classmate to explain one user story and how they would test it.</li>
-        <li>After the walkthrough, record the actual feedback, make any useful revision, and ask the reviewer to retry the same check before closing the related issue or pull request.</li>
+        <li>Classmate walkthrough is still pending. Ask a classmate to explain one user story and how they would test it. Do not write sample feedback as if it came from a real classmate.</li>
+        <li>After the walkthrough, record what the classmate actually says, decide whether to accept, investigate, save for later, or decline each suggestion, and explain the reason. Update this plan or the site when a change is useful.</li>
+        <li>Ask the classmate to retry the same check after a change. If no classmate is available or the review is delayed, record the request and contact Professor Williams for guidance.</li>
+        <li>When the instructor assigns a group, replace the placeholder project information with the real group project, my contribution, and the shared repository link.</li>
+        <li>Submit the live Plan page link in the existing course project record. Keep the career reflection private in Canvas; do not publish it on this website.</li>
       </ul>
-      <p>AI helped compare framework options and organize this plan. I checked the static export and static generation claims against the official Next.js and SvelteKit documentation.</p>
+      <p><strong>AI review and decisions:</strong> I used AI as a reviewer for the plan, not as a source of facts about my experience. I checked suggestions against the actual site and assignment before deciding what to change. I kept Projects First because it lets a recruiter reach project evidence quickly. I kept the existing HTML, CSS, and JavaScript implementation instead of switching to a framework because the portfolio is small and already works as a static site. I corrected the design description to match the dark graphite and lime design that is actually published. I also updated the résumé and contact notes to match the files and links that are already in the repository. I will review any future AI or peer suggestions individually and will not add claims, group details, or feedback that I cannot verify.</p>
+      <p><strong>Current status:</strong> The written plan and portfolio structure are in place. The classmate walkthrough, any feedback-based revision, group assignment details, final link checks, and course-record submission still need to be completed or confirmed.</p>
+      <p><a href="https://github.com/lekhasaravanakumar/is117-portfolio">Portfolio GitHub repository</a> | <a href="https://github.com/lekhasaravanakumar/is117-portfolio/blob/main/plan.html">Plan source on GitHub</a></p>
       <p><a href="index.html">Return to the portfolio homepage</a></p>
     </section>
   </main>

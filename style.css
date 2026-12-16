@@ -264,3 +264,87 @@ footer { min-height:90px; padding:20px 7.5%; display:flex; align-items:center; j
   .plan-page .hero { padding-top: 58px; }
   .plan-page .hero-visual { height: 290px; }
 }
+
+
+/* Plan page roadmap graphic: a distinct visual from the homepage network mark. */
+.plan-page .plan-visual {
+  min-height: 360px;
+  background:
+    radial-gradient(ellipse at 50% 52%, #29392c 0, #1b2721 42%, #131a17 78%);
+}
+.plan-page .plan-visual:before {
+  background-image:
+    linear-gradient(#b8ef6b0c 1px, transparent 1px),
+    linear-gradient(90deg, #b8ef6b0c 1px, transparent 1px);
+  background-size: 26px 26px;
+  mask-image: linear-gradient(90deg, transparent, black 22%, black 78%, transparent);
+}
+.plan-page .plan-visual:after { display: none; }
+.plan-page .plan-grid-lines {
+  position: absolute;
+  inset: 16% 9%;
+  border: 1px solid #a6d66d35;
+  clip-path: polygon(8% 0, 92% 0, 100% 15%, 100% 85%, 92% 100%, 8% 100%, 0 85%, 0 15%);
+}
+.plan-page .plan-track {
+  position: absolute;
+  top: 48%;
+  left: 14%;
+  right: 14%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c2f36b, #c2f36b, transparent);
+  box-shadow: 0 0 14px #c2f36b66;
+}
+.plan-page .plan-step {
+  position: absolute;
+  top: 50%;
+  width: 27%;
+  min-height: 112px;
+  padding: 13px 10px;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid #8eaf6b88;
+  background: linear-gradient(145deg, #202e25f2, #121a16f5);
+  box-shadow: 0 12px 35px #0005, 0 0 22px #c2f36b12;
+  z-index: 2;
+}
+.plan-page .plan-step-one { left: 7%; }
+.plan-page .plan-step-two { left: 50%; transform: translate(-50%, -50%); border-color: var(--lime); }
+.plan-page .plan-step-three { right: 7%; }
+.plan-page .plan-step span {
+  color: var(--lime);
+  font: .65rem var(--mono);
+  letter-spacing: .12em;
+}
+.plan-page .plan-step b {
+  color: var(--text);
+  font-size: .85rem;
+  letter-spacing: .08em;
+}
+.plan-page .plan-step small {
+  color: #91a092;
+  font: .48rem var(--mono);
+  letter-spacing: .06em;
+  text-align: center;
+}
+.plan-page .plan-marker {
+  position: absolute;
+  top: calc(50% - 7px);
+  left: calc(50% - 7px);
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--lime);
+  border-radius: 50%;
+  background: #18231b;
+  box-shadow: 0 0 20px var(--lime);
+  z-index: 3;
+}
+@media (max-width: 600px) {
+  .plan-page .plan-step { min-height: 94px; padding: 9px 5px; }
+  .plan-page .plan-step b { font-size: .72rem; }
+  .plan-page .plan-step small { font-size: .4rem; }
+}

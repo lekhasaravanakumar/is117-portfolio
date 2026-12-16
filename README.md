@@ -30,3 +30,10 @@ The T-shirt project is in [is117-brand-studio](https://github.com/lekhasaravanak
 [Open the live Improve feedback and revision record](https://lekhasaravanakumar.github.io/is117-portfolio/improve.html)
 
 The peer walkthrough, feedback-based change, and reviewer retry are pending until a classmate completes the review. The record will be updated with actual feedback and results.
+
+
+## Final Product - project article
+
+[Open the Midnight Arcade case study](https://lekhasaravanakumar.github.io/is117-portfolio/midnight-arcade-case-study.html)
+
+The article explains the project problem, audience assumption, solution, contribution, automated checks, AI assistance, limitations, and connection to a Cybersecurity Analyst job posting.

@@ -476,9 +476,9 @@ footer { min-height:90px; padding:20px 7.5%; display:flex; align-items:center; j
 }
 .buildab-page .buildab-checks > p {
   max-width: 900px;
-  padding: 18px 20px;
-  background: #c2f36b0c;
-  border-left: 2px solid var(--lime);
+  padding: 18px 0;
+  background: transparent;
+  border-left: 0;
 }
 .buildab-page footer { margin-top: 10px; }
 @media (max-width: 700px) {

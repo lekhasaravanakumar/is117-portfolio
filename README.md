@@ -2,9 +2,13 @@
 
 My personal portfolio for IS117.
 
-## Portfolio
+## Build A/B
 
-[Open the live portfolio](https://lekhasaravanakumar.github.io/is117-portfolio/)
+- [Build A - Projects First](https://lekhasaravanakumar.github.io/is117-portfolio/)
+- [Build B - About First](https://lekhasaravanakumar.github.io/is117-portfolio/about-first.html)
+- [Build A/B notes, setup, status, and comparison](https://lekhasaravanakumar.github.io/is117-portfolio/build-ab.html)
+
+Both layouts share the same stylesheet and résumé PDF. The repository's main branch is published with GitHub Pages.
 
 ## Review 2 - Plan
 
@@ -12,8 +16,10 @@ My personal portfolio for IS117.
 
 [View the Portfolio Plan source on GitHub](https://github.com/lekhasaravanakumar/is117-portfolio/blob/main/plan.html)
 
-**Course submission reminder:** Submit the live Portfolio Plan link above in the existing course project record. Keep the career reflection private in Canvas; it does not belong on the public portfolio.
-
 ## Project files
 
-The résumé PDF is stored as `resume.pdf` and linked from the portfolio homepage.
+The résumé PDF is stored as `resume.pdf` and linked from both portfolio layouts.
+
+The T-shirt project is in [is117-brand-studio](https://github.com/lekhasaravanakumar/is117-brand-studio). The group business project is waiting for the instructor's group assignment, so its case study and shared repository link will be added later.
+
+**Course reminder:** Keep the career reflection private in Canvas. Do not publish it on the portfolio.

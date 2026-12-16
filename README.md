@@ -23,3 +23,10 @@ The résumé PDF is stored as `resume.pdf` and linked from both portfolio layout
 The T-shirt project is in [is117-brand-studio](https://github.com/lekhasaravanakumar/is117-brand-studio). The group business project is waiting for the instructor's group assignment, so its case study and shared repository link will be added later.
 
 **Course reminder:** Keep the career reflection private in Canvas. Do not publish it on the portfolio.
+
+
+## Review 4 - Improve
+
+[Open the live Improve feedback and revision record](https://lekhasaravanakumar.github.io/is117-portfolio/improve.html)
+
+The peer walkthrough, feedback-based change, and reviewer retry are pending until a classmate completes the review. The record will be updated with actual feedback and results.

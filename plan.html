@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Planning notes for my IS117 personal portfolio.">
+  <title>Portfolio Plan | IS117</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Portfolio Plan.</div>
+    <nav>
+      <a href="index.html">Portfolio Home</a>
+      <a href="#audience">Audience</a>
+      <a href="#stories">User Stories</a>
+      <a href="#checks">Checks</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">IS117 Portfolio Project</p>
+      <h1>Plan before building.</h1>
+      <p class="intro">This page records the audience, design choices, user stories, tools, and checks for my personal portfolio.</p>
+      <a class="button" href="index.html">View Portfolio</a>
+    </section>
+
+    <section class="section" id="audience">
+      <p class="eyebrow">01 / Audience and Goal</p>
+      <h2>Who is this portfolio for?</h2>
+      <p><strong>Target role:</strong> Cybersecurity Analyst.</p>
+      <p><strong>Main reader:</strong> A hiring manager or internship recruiter looking for students interested in cybersecurity.</p>
+      <p><strong>Goal:</strong> Help the reader understand my interests, view my coursework projects, open the code, and find my professional profiles and resume.</p>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">02 / Layout Decision</p>
+      <h2>Projects First or About First?</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>Projects First</h3>
+          <p>Shows project examples near the beginning, followed by About, resume, and contact information. This helps a recruiter reach evidence of my work quickly.</p>
+        </article>
+        <article class="project-card">
+          <h3>About First</h3>
+          <p>Introduces me and my interests before showing projects. This gives more background first, but makes the reader scroll farther to reach the work.</p>
+        </article>
+      </div>
+      <p><strong>Choice:</strong> Projects First. The main reader is a recruiter, so I want the projects and evidence to be easy to find. The About section will still explain my interest in cybersecurity.</p>
+      <p><strong>Visual direction:</strong> Keep the current warm ivory background, deep purple text, and pink, orange, and teal accents. Use clear headings, readable text, and consistent project cards so the site feels creative but organized.</p>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">03 / Tools</p>
+      <h2>Framework comparison</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>Next.js</h3>
+          <p>Uses React components and can export a site as static HTML, CSS, and JavaScript files. This connects to the React documentary and can be hosted on a static host.</p>
+          <p><a href="https://nextjs.org/docs/pages/guides/static-exports">Official Next.js static export documentation</a></p>
+        </article>
+        <article class="project-card">
+          <h3>SvelteKit</h3>
+          <p>Uses Svelte and can generate static files with its adapter-static option. It is also suitable for static hosting, but uses a different component framework.</p>
+          <p><a href="https://svelte.dev/docs/kit/adapter-static">Official SvelteKit static generation documentation</a></p>
+        </article>
+      </div>
+      <p><strong>Planned choice:</strong> Next.js because it uses React, which connects to the documentary and the component concepts in this assignment. Its static export supports static hosting. My current portfolio is still built with HTML and CSS, so this is a planned direction and not a claim that I have rebuilt it in Next.js.</p>
+      <p><strong>Other tools:</strong> GitHub for source code and version history, and GitHub Pages for hosting.</p>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">04 / React Concepts</p>
+      <h2>Examples from my projects</h2>
+      <p><strong>Component:</strong> A project card is a reusable part of a page. My portfolio uses repeated project cards with a similar structure. In React, that repeated structure could be made into one reusable component.</p>
+      <p><strong>State:</strong> The selected T-shirt size on my Midnight Arcade store is information that changes when a shopper chooses S, M, L, or XL.</p>
+      <p><strong>Documentary:</strong> Watch the <a href="https://www.youtube.com/watch?v=8pDqJVdNa44">React documentary</a> and connect one idea from it to these examples.</p>
+    </section>
+
+    <section class="section" id="stories">
+      <p class="eyebrow">05 / User Stories</p>
+      <h2>What should a reader be able to do?</h2>
+      <article class="project-card">
+        <h3>Story 1: Understand my direction</h3>
+        <p>As a hiring manager, I want to understand what the student is interested in so I can see whether their goals fit the role.</p>
+        <p><strong>Check:</strong> Open the homepage and find my field of study and cybersecurity interests.</p>
+      </article>
+      <article class="project-card">
+        <h3>Story 2: Explore the T-shirt project</h3>
+        <p>As a hiring manager, I want to view the T-shirt project and its code so I can see an example of completed work.</p>
+        <p><strong>Check:</strong> Open the live store, try the shopping flow, and follow the repository link.</p>
+        <p><a href="https://lekhasaravanakumar.github.io/is117-brand-studio/midnight-arcade/">Try the Midnight Arcade store</a> | <a href="https://github.com/lekhasaravanakumar/is117-brand-studio">T-shirt project repository</a></p>
+      </article>
+      <article class="project-card">
+        <h3>Story 3: Understand the group project</h3>
+        <p>As a hiring manager, I want to understand the student's contribution to the group project.</p>
+        <p><strong>Check:</strong> Find the group project description, my actual contribution, and the group repository. Label unfinished work as in progress.</p>
+        <p><strong>Group repository:</strong> Add the team's confirmed repository link before final submission.</p>
+      </article>
+      <article class="project-card">
+        <h3>Story 4: Find professional materials</h3>
+        <p>As a hiring manager, I want to find the student's resume and professional profiles.</p>
+        <p><strong>Check:</strong> Open the resume and confirm that the GitHub and LinkedIn links lead to the real profiles.</p>
+        <p><a href="https://github.com/lekhasaravanakumar">GitHub profile</a> | <a href="https://www.linkedin.com/in/lekhasaravanakumar/">LinkedIn profile</a></p>
+        <p><strong>Resume:</strong> Add a readable resume file when the draft is ready.</p>
+      </article>
+      <article class="project-card">
+        <h3>Story 5: Use the portfolio on a phone</h3>
+        <p>As a phone user, I want to read the portfolio and open its projects without struggling with the layout.</p>
+        <p><strong>Check:</strong> Open the site at a phone-sized width, navigate with the keyboard, and confirm that links and focus indicators are usable.</p>
+      </article>
+    </section>
+
+    <section class="section" id="checks">
+      <p class="eyebrow">06 / Accessibility, Privacy, and Measurement</p>
+      <h2>How I will check the portfolio</h2>
+      <ul>
+        <li>Keyboard check: use Tab and Enter to reach links and controls, and confirm the focus is visible.</li>
+        <li>Phone check: test the main pages at a narrow screen width and make sure text and links are readable.</li>
+        <li>Privacy: do not publish a home address, private phone number, or private career reflection. Link only to professional profiles intended to be public.</li>
+        <li>Data minimization: do not add visitor tracking or collect personal information for this portfolio.</li>
+        <li>Link check: open every project, repository, resume, GitHub, and LinkedIn link.</li>
+      </ul>
+      <p><strong>One measure:</strong> Ask a classmate to find a project and open its code without help. Record whether they succeed and how long it takes. No analytics tool is needed for this planned check.</p>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">07 / Feedback and Next Steps</p>
+      <h2>What still needs to happen?</h2>
+      <ul>
+        <li>Watch the React documentary and add one idea I learned.</li>
+        <li>Confirm the correct group project repository and add the link.</li>
+        <li>Prepare a readable resume file.</li>
+        <li>Ask a classmate to explain one user story and how they would test it.</li>
+        <li>Revise this plan based on real feedback, then record what changed.</li>
+      </ul>
+      <p>AI helped compare framework options and organize this plan. I checked the static export and static generation claims against the official Next.js and SvelteKit documentation.</p>
+      <p><a href="index.html">Return to the portfolio homepage</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>IS117 personal portfolio planning record.</p>
+  </footer>
+</body>
+</html>

@@ -348,3 +348,5 @@ footer { min-height:90px; padding:20px 7.5%; display:flex; align-items:center; j
   .plan-page .plan-step b { font-size: .72rem; }
   .plan-page .plan-step small { font-size: .4rem; }
 }
+
+.card-actions { display:flex; flex-wrap:wrap; align-items:center; gap:10px 20px; }

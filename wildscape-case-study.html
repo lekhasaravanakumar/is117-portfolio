@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wildscape Discovery Build A case study by Lekha Saravanakumar for IS117.">
+  <meta name="theme-color" content="#101514">
+  <title>Wildscape Discovery | Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .case-page main { width:min(1000px,86%); margin:auto; }
+    .case-page .case-hero { padding:90px 0 70px; border-bottom:1px solid var(--line); }
+    .case-page .case-hero h1 { max-width:850px; font-size:clamp(3.2rem,8vw,6.5rem); }
+    .case-page .case-hero .hero-intro { max-width:720px; }
+    .case-page .case-meta { display:flex; flex-wrap:wrap; gap:10px 24px; margin-top:30px; color:#91a092; font: .65rem var(--mono); letter-spacing:.08em; }
+    .case-page .case-section { padding:58px 0; border-bottom:1px solid var(--line); }
+    .case-page .case-section h2 { margin:8px 0 22px; font-size:clamp(2rem,4.5vw,3.4rem); }
+    .case-page .case-section h3 { margin:24px 0 8px; font-size:1.15rem; }
+    .case-page .case-section p,.case-page .case-section li { color:#b5beb6; font-size:.94rem; line-height:1.85; }
+    .case-page .case-section ul,.case-page .case-section ol { padding-left:1.3rem; }
+    .case-page .case-section li { margin:8px 0; padding-left:5px; }
+    .case-page .case-section a { color:var(--lime); text-underline-offset:4px; overflow-wrap:anywhere; }
+    .case-page .case-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin-top:24px; }
+    .case-page .case-card { padding:24px; background:var(--panel); border:1px solid var(--line); }
+    .case-page .case-card h3 { margin:0 0 8px; }
+    .case-page .case-card p:last-child { margin-bottom:0; }
+    .case-page .case-note { padding:20px 22px; margin-top:24px; border-left:2px solid var(--lime); background:var(--panel); }
+    .case-page .case-note p:last-child { margin-bottom:0; }
+    .case-page footer { margin-top:0; }
+    @media(max-width:650px) { .case-page .case-hero { padding:65px 0 50px; }.case-page .case-section { padding:45px 0; }.case-page .case-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body class="case-page">
+  <header class="site-header">
+    <a class="wordmark" href="index.html">LS<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#approach">About</a>
+      <a href="build-ab.html">IS117</a>
+    </nav>
+    <span class="header-note">CASE STUDY / 02</span>
+  </header>
+  <main>
+    <section class="case-hero">
+      <p class="eyebrow">IS117 / GROUP BUSINESS PROJECT / MY CONTRIBUTION</p>
+      <h1>Find a stay<br><span>worth the escape.</span></h1>
+      <p class="hero-intro">Wildscape is a getaway discovery concept for people looking beyond standard hotels. My individual contribution was the Discovery experience, Build A, which helps visitors browse unusual stays and save options for a possible trip.</p>
+      <div class="case-meta"><span>ROLE / DISCOVERY BUILD A</span><span>TOOLS / HTML · CSS · JAVASCRIPT · GITHUB PAGES</span><span>STATUS / INDIVIDUAL BUILD PUBLISHED</span></div>
+    </section>
+
+    <section class="case-section">
+      <p class="eyebrow">01 / THE PROJECT</p>
+      <h2>A different kind of getaway search<span class="lime">.</span></h2>
+      <p>Wildscape focuses on non-hotel stays such as treehouses, glass cabins, domes, tiny homes, and remote hideaways. The idea is to make it easier for someone planning a short getaway to discover places that feel different from a standard hotel listing.</p>
+      <p>The project was developed as an IS117 group business assignment. I was responsible for the Discovery-focused version. My teammate is responsible for a separate Comparison-focused version, so this case study describes only my own work.</p>
+      <div class="case-note"><p><strong>Customer and task:</strong> Friends planning a weekend getaway for four people need to browse unusual stays, review sample nightly prices and key details, and save a couple of options to consider.</p></div>
+    </section>
+
+    <section class="case-section">
+      <p class="eyebrow">02 / PLANNING AND DECISIONS</p>
+      <h2>Design around discovery<span class="lime">.</span></h2>
+      <p>I planned the page around browsing first rather than asking visitors to compare a long list immediately. The main task is to find appealing options, narrow the results, open a listing for more details, and keep a shortlist.</p>
+      <div class="case-grid">
+        <article class="case-card"><h3>Discovery approach</h3><p>Use categories, search, listing cards, and a saved shortlist to help someone explore options at their own pace.</p></article>
+        <article class="case-card"><h3>Customer success</h3><p>A visitor can find relevant stays, understand the sample details, save options, and return to the shortlist after refreshing the page.</p></article>
+      </div>
+      <h3>Planning materials</h3>
+      <ul>
+        <li><a href="https://github.com/lekhasaravanakumar/wildscape-group-business/blob/main/docs/review-2-plan.md">Review 2: Discovery plan</a> describes the customer, task, user stories, page structure, tools, and checks.</li>
+        <li><a href="https://github.com/lekhasaravanakumar/wildscape-group-business">Wildscape repository</a> contains the shared project source and documentation.</li>
+      </ul>
+    </section>
+
+    <section class="case-section">
+      <p class="eyebrow">03 / MY BUILD</p>
+      <h2>From browsing to a shortlist<span class="lime">.</span></h2>
+      <p>I built and published the Discovery page using HTML, CSS, and JavaScript. The visual direction uses a warm, nature-inspired palette and editorial-style listing cards to fit the getaway concept.</p>
+      <ul>
+        <li>Browse sample stays across treehouses, glass cabins, domes, and tiny homes.</li>
+        <li>Search listings and filter by stay category.</li>
+        <li>Sort sample nightly prices from low to high or high to low.</li>
+        <li>Open a stay's details to review its information.</li>
+        <li>Save and remove stays from a shortlist.</li>
+        <li>Compare two saved stays and keep the shortlist after a page refresh using browser local storage.</li>
+        <li>Use the page on a phone-sized screen and navigate interactive controls with a keyboard.</li>
+      </ul>
+      <p>The listings, images, and prices are sample demonstration content. The site does not check real availability, accept bookings, or process payments.</p>
+      <div class="case-note"><p><strong>Try the Discovery build:</strong> <a href="https://lekhasaravanakumar.github.io/wildscape-group-business/">Open the live Wildscape Discovery website</a>.</p></div>
+    </section>
+
+    <section class="case-section">
+      <p class="eyebrow">04 / TESTING AND IMPROVEMENT</p>
+      <h2>Check the task, then refine it<span class="lime">.</span></h2>
+      <p>I checked the published Discovery page by carrying out the main customer actions rather than relying only on how the page looked.</p>
+      <div class="case-grid">
+        <article class="case-card"><h3>Build checks</h3><ul><li>Search returned the expected stay.</li><li>Category filters worked.</li><li>Stay details opened.</li><li>Saving and removing stays worked.</li><li>Two saved stays could be compared.</li><li>The shortlist remained after refresh.</li></ul></article>
+        <article class="case-card"><h3>Review 4 improvement</h3><ul><li>Added price sorting in both directions.</li><li>Checked sorting across categories.</li><li>Checked search while sorting was active.</li><li>Checked the sort control on a phone-sized screen and with keyboard navigation.</li></ul></article>
+      </div>
+      <p>During the visual review, I also corrected the stay images so they better matched their listing titles and replaced a broken image for Mosslight Hideaway. I checked the updated live page and confirmed the image displayed.</p>
+      <p><a href="https://github.com/lekhasaravanakumar/wildscape-group-business/blob/main/docs/review-3-discovery.md">Review 3: Discovery build record</a> · <a href="https://github.com/lekhasaravanakumar/wildscape-group-business/blob/main/docs/review-4-discovery.md">Review 4: Discovery improvement and checks</a></p>
+      <div class="case-note"><p><strong>Still to complete:</strong> An outside classmate walkthrough and retry have not yet been recorded. The checks above are my own tests, not a claim that a classmate tested the page. The shared group comparison and final choice between both approaches also remain separate group tasks.</p></div>
+    </section>
+
+    <section class="case-section">
+      <p class="eyebrow">05 / WHAT I LEARNED</p>
+      <h2>Make the main task work first<span class="lime">.</span></h2>
+      <p>This project gave me practice turning a customer goal into a working page with several connected interactions. I learned that small details matter: search and sorting need to work together, saved information should still be there after a refresh, and images need to support the content rather than distract from it.</p>
+      <p>Testing the live page helped me catch issues that were not obvious while building. I also learned to keep demo limitations clear so visitors do not mistake sample listings for real booking information.</p>
+    </section>
+
+    <section class="case-section">
+      <p class="eyebrow">06 / PROJECT LINKS</p>
+      <h2>Explore the work<span class="lime">.</span></h2>
+      <ul>
+        <li><a href="https://lekhasaravanakumar.github.io/wildscape-group-business/">Live Discovery Build A</a></li>
+        <li><a href="https://github.com/lekhasaravanakumar/wildscape-group-business">Wildscape GitHub repository</a></li>
+        <li><a href="https://github.com/lekhasaravanakumar/wildscape-group-business/blob/main/docs/review-2-plan.md">Review 2 plan</a></li>
+        <li><a href="https://github.com/lekhasaravanakumar/wildscape-group-business/blob/main/docs/review-3-discovery.md">Review 3 Discovery build</a></li>
+        <li><a href="https://github.com/lekhasaravanakumar/wildscape-group-business/blob/main/docs/review-4-discovery.md">Review 4 Discovery improvement</a></li>
+        <li><a href="build-ab.html">IS117 portfolio Build A/B and process page</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><a class="wordmark" href="index.html">LS<span>.</span></a><span>WILDSCAPE / DISCOVERY BUILD A</span><span>NJIT / 2026</span></footer>
+</body>
+</html>

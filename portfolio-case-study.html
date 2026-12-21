@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio project case study: audience, layout decisions, build process, checks, peer review, and next steps.">
+  <meta name="theme-color" content="#101514">
+  <title>Portfolio Case Study | Lekha Saravanakumar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="buildab-page">
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Portfolio home">LS<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Build A</a>
+      <a href="about-first.html">Build B</a>
+      <a href="build-ab.html">Build A/B</a>
+      <a href="improve.html">Improve</a>
+    </nav>
+    <span class="header-note">PROJECT / PORTFOLIO CASE STUDY</span>
+  </header>
+
+  <main>
+    <section class="section buildab-hero" style="border-top:0;padding-top:75px">
+      <p class="eyebrow">IS117 / INDIVIDUAL PORTFOLIO PROJECT</p>
+      <h1 style="font-size:clamp(3rem,7vw,5.8rem)">A portfolio built<br><span>to show the work.</span></h1>
+      <p class="hero-intro">I built a personal portfolio to help a hiring manager or internship recruiter understand my interest in cybersecurity, find examples of my work, and open my résumé and professional profiles.</p>
+      <div class="project-grid buildab-layouts" style="margin-top:35px">
+        <article class="project-card">
+          <h3>Build A / Projects First</h3>
+          <p>My selected layout. Project examples appear near the top so a recruiter can reach evidence of my work quickly.</p>
+          <p><a class="text-link" href="index.html">View live Build A <span>↗</span></a></p>
+        </article>
+        <article class="project-card">
+          <h3>Build B / About First</h3>
+          <p>The alternate layout introduces my background before showing the projects.</p>
+          <p><a class="text-link" href="about-first.html">View live Build B <span>↗</span></a></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section buildab-section">
+      <p class="eyebrow">01 / THE PROBLEM AND AUDIENCE</p>
+      <h2>What should a recruiter find? <span class="lime">.</span></h2>
+      <p><strong>Target role:</strong> Cybersecurity Analyst.</p>
+      <p><strong>Audience:</strong> A hiring manager or internship recruiter looking for a student interested in cybersecurity.</p>
+      <p><strong>Problem:</strong> A recruiter should not have to search through unrelated information to understand my direction or find evidence. The site needs to make my projects, individual contributions, résumé, GitHub, and LinkedIn easy to locate.</p>
+      <p><strong>Goal:</strong> Introduce my interests, show completed and in-progress work accurately, and provide direct paths to try projects and inspect their source code.</p>
+    </section>
+
+    <section class="section buildab-section">
+      <p class="eyebrow">02 / DESIGN DECISION</p>
+      <h2>Why I chose Projects First<span class="lime">.</span></h2>
+      <div class="about-grid buildab-process">
+        <div>
+          <h3>Build A / Projects First</h3>
+          <p>The homepage introduces my cybersecurity direction and then shows Projects &amp; exploration. A recruiter can reach the project examples without scrolling past a long personal introduction.</p>
+        </div>
+        <div>
+          <h3>Build B / About First</h3>
+          <p>The alternate version introduces my background and interests before the project section. It gives more context first, but makes readers go farther to reach the work.</p>
+        </div>
+      </div>
+      <p><strong>My choice:</strong> Build A. Since my main reader is a hiring manager or recruiter, I decided that project evidence should be easy to reach. The About section still explains why I am interested in cybersecurity.</p>
+      <p><strong>Visual direction:</strong> I used a dark graphite background, green-gray panels, light text, and lime accents. Manrope is used for the main text and DM Mono for small technical labels. The network-inspired graphic and structured project cards support a focused, technical look.</p>
+    </section>
+
+    <section class="section buildab-section">
+      <p class="eyebrow">03 / WHAT I BUILT</p>
+      <h2>The working portfolio<span class="lime">.</span></h2>
+      <p>I created two live page orders in one repository. Build A is <code>index.html</code>; Build B is <code>about-first.html</code>. Both use the shared <code>style.css</code> file and include links to my résumé and professional profiles.</p>
+      <div class="project-grid buildab-projects" style="margin-top:25px">
+        <article class="project-card">
+          <h3>Midnight Arcade / Individual project</h3>
+          <p>A completed one-shirt storefront. I worked on the brand direction, page design, and interactive shopping experience, including the demo shopping flow.</p>
+          <p><a href="https://lekhasaravanakumar.github.io/is117-brand-studio/midnight-arcade/">Try the live T-shirt store</a></p>
+          <p><a href="https://github.com/lekhasaravanakumar/is117-brand-studio">View the T-shirt project code</a></p>
+          <p><a href="midnight-arcade-case-study.html">Read the T-shirt case study</a></p>
+        </article>
+        <article class="project-card">
+          <h3>Wildscape / Group business project</h3>
+          <p>My individual contribution is the Discovery experience for browsing, filtering, sorting, and saving unusual getaway stays. The wider group project also includes a separate Comparison build. Group work is still in progress.</p>
+          <p><a href="https://lekhasaravanakumar.github.io/wildscape-group-business/">Try my Discovery Build A</a></p>
+          <p><a href="https://github.com/lekhasaravanakumar/wildscape-group-business">View the Wildscape repository</a></p>
+          <p><a href="wildscape-case-study.html">Read my Discovery case study</a></p>
+          <p class="card-status">DISCOVERY BUILD PUBLISHED / GROUP WORK IN PROGRESS</p>
+        </article>
+        <article class="project-card">
+          <h3>Security Lab / Beginner learning</h3>
+          <p>I completed a beginner TryHackMe room and explored security concepts in a controlled learning environment.</p>
+          <p class="card-status">BEGINNER LAB / COMPLETED</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section buildab-section">
+      <p class="eyebrow">04 / TOOLS AND AI</p>
+      <h2>How I made it<span class="lime">.</span></h2>
+      <p><strong>Tools used:</strong> HTML, CSS, and JavaScript for the site; GitHub for source code and version history; GitHub Pages for hosting; and a browser for checking the published pages.</p>
+      <p><strong>How AI helped:</strong> I used AI as a coding and writing assistant to draft and revise HTML and CSS, organize repeated page sections, troubleshoot layout issues, and improve project descriptions. I reviewed the suggestions and chose what to keep. I also checked that the descriptions matched my actual work. AI did not replace testing the links or making the design decisions.</p>
+      <p><strong>What I kept:</strong> I kept the Projects First order because it fits the recruiter audience. I kept the simpler HTML and CSS approach rather than adding a framework because this is a small informational portfolio and the current tools are enough to build and publish it.</p>
+    </section>
+
+    <section class="section buildab-section buildab-checks">
+      <p class="eyebrow">05 / CHECKS AND RESULTS</p>
+      <h2>What I checked<span class="lime">.</span></h2>
+      <ul>
+        <li>Both page layouts are published as separate GitHub Pages pages.</li>
+        <li>I opened the live Midnight Arcade project, its repository, and the résumé PDF from the portfolio.</li>
+        <li>I checked that my GitHub and LinkedIn profile links open.</li>
+        <li>I checked the group project link and repository and labeled the group work as in progress.</li>
+        <li>I compared the same basic find-and-open task on Build A and Build B. My own check worked in both versions.</li>
+      </ul>
+      <p><strong>Important limit:</strong> My Build A/B and Improve records identify the classmate walkthrough, peer feedback, feedback-based change, and reviewer retry as pending. I am not presenting my own checks as a classmate test, and I am not claiming a peer-review fix or retest that has not been recorded.</p>
+      <p><a class="text-link" href="build-ab.html">Open the Build A/B comparison and checks <span>↗</span></a></p>
+      <p><a class="text-link" href="improve.html">Open the Improve and peer-review record <span>↗</span></a></p>
+      <p><a href="https://github.com/lekhasaravanakumar/is117-portfolio/issues">View portfolio GitHub issues</a>. Peer-review issue links and the resulting change should be added here once the actual reviewer feedback and issue are recorded.</p>
+    </section>
+
+    <section class="section buildab-section">
+      <p class="eyebrow">06 / SOURCE AND PROFESSIONAL LINKS</p>
+      <h2>Open the work<span class="lime">.</span></h2>
+      <p><a href="https://github.com/lekhasaravanakumar/is117-portfolio">Portfolio source repository</a></p>
+      <p><a href="resume.pdf" target="_blank" rel="noopener noreferrer">Open my résumé PDF</a></p>
+      <p><a href="https://github.com/lekhasaravanakumar" target="_blank" rel="noopener noreferrer">GitHub profile</a></p>
+      <p><a href="https://www.linkedin.com/in/lekhasaravanakumar/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a></p>
+      <p><strong>What I learned:</strong> The order of information affects how quickly a reader can find evidence. Building two versions made that choice easier to compare. I also learned that a portfolio needs more than a visual design: links, project descriptions, status labels, and checks all need to be accurate.</p>
+      <p><strong>What I would try next:</strong> Complete the classmate walkthrough, record the real feedback in the Improve page, make a meaningful change based on that feedback, and ask the reviewer to repeat the same task. I would also continue improving the mobile layout and add new project evidence as I gain experience.</p>
+    </section>
+  </main>
+
+  <footer><a class="wordmark" href="index.html">LS<span>.</span></a><span>PORTFOLIO PROJECT / IS117</span><span>NJIT / 2026</span></footer>
+</body>
+</html>

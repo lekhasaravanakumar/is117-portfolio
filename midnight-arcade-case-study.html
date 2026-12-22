@@ -59,7 +59,7 @@
       <h2>A working storefront demo<span class="lime">.</span></h2>
       <div class="case-feature-grid">
         <article class="case-feature"><span>01</span><h3>Brand direction</h3><p>Midnight Arcade uses a neon arcade-inspired look, bold typography, and playful copy to make the product page feel more recognizable.</p></article>
-        <article class="case-feature"><span>02</span><h3>Product selection</h3><p>Visitors can choose a size from S, M, L, or XL and add the fictional $28 white T-shirt to the demo bag. The intended maximum is 20 shirts across the entire bag, including different sizes.</p></article>
+        <article class="case-feature"><span>02</span><h3>Product selection</h3><p>Visitors can choose a size from S, M, L, or XL and add the fictional $28 white T-shirt to the demo bag. The maximum is 10 shirts across the entire bag, including different sizes.</p></article>
         <article class="case-feature"><span>03</span><h3>Demo bag and order</h3><p>The page updates the bag and order summary, then creates a fictional order reference for the demo. The browser stores demo order history locally.</p></article>
         <article class="case-feature"><span>04</span><h3>Clear limits</h3><p>This is a classroom demonstration, not a real store. It does not take payment or collect personal information.</p></article>
       </div>
@@ -106,7 +106,7 @@
         <article class="case-feature"><span>01 / PROBLEM</span><h3>No quantity limit</h3><p>During peer review, Victoria found that the demo bag accepted an extremely large number of shirts. A shopper could add thousands of shirts instead of being stopped at a reasonable limit.</p></article>
         <article class="case-feature"><span>02 / WORKING SOLUTION</span><h3>A complete shopping flow</h3><p>The storefront lets a shopper choose a size, add shirts to the bag, see the quantity and total, place a demo order, and find the saved order again after refreshing the page.</p></article>
         <article class="case-feature"><span>03 / CHECK</span><h3>Test the order flow</h3><p>One browser test adds 2 size-M shirts, checks that the bag shows 2 and the total is $56, places the demo order, and refreshes the page to confirm the order reference and total are still in the order history.</p></article>
-        <article class="case-feature"><span>04 / WHAT CHANGED</span><h3>Set the limit to 20</h3><p>I changed the bag limit to 20 shirts total across all sizes and added a browser test that tries to add a 21st shirt. The code is committed to the main branch. The latest deployment check still needs to pass, so the live site and the new limit have not yet been confirmed.</p></article>
+        <article class="case-feature"><span>04 / WHAT CHANGED</span><h3>Set the limit to 10</h3><p>I set the bag limit to 10 shirts total across all sizes and added a browser test that tries to add an 11th shirt. The 10-shirt limit is the change I am presenting. The browser test checks that the bag cannot go over 10 shirts in total.</p></article>
       </div>
       <div class="case-inline-links">
         <a href="https://github.com/lekhasaravanakumar/is117-brand-studio/issues/7" target="_blank" rel="noopener noreferrer">View peer feedback ↗</a>

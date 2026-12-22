@@ -623,3 +623,12 @@ footer { min-height:90px; padding:20px 7.5%; display:flex; align-items:center; j
 .wildscape-art-label { position:absolute; z-index:1; left:20px; right:16px; bottom:17px; color:#fff; font: .58rem var(--mono); letter-spacing:.1em; }
 @media(max-width:600px) { .wildscape-art { height:190px; } }
 @media(prefers-reduced-motion:reduce) { .wildscape-art img { transition:none; } }
+
+/* Personal portfolio project image */
+.portfolio-art { height:220px; position:relative; overflow:hidden; background:#101c2b; }
+.portfolio-art img { display:block; width:100%; height:100%; object-fit:cover; object-position:center 50%; transition:transform .35s ease; }
+.work-card:hover .portfolio-art img { transform:scale(1.035); }
+.portfolio-art:after { content:""; position:absolute; inset:35% 0 0; background:linear-gradient(transparent,#101514d9); pointer-events:none; }
+.portfolio-art-label { position:absolute; z-index:1; left:20px; right:16px; bottom:17px; color:#fff; font:.58rem var(--mono); letter-spacing:.1em; }
+@media(max-width:600px) { .portfolio-art { height:190px; } }
+@media(prefers-reduced-motion:reduce) { .portfolio-art img { transition:none; } }

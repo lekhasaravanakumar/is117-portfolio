@@ -59,7 +59,7 @@
       <h2>A working storefront demo<span class="lime">.</span></h2>
       <div class="case-feature-grid">
         <article class="case-feature"><span>01</span><h3>Brand direction</h3><p>Midnight Arcade uses a neon arcade-inspired look, bold typography, and playful copy to make the product page feel more recognizable.</p></article>
-        <article class="case-feature"><span>02</span><h3>Product selection</h3><p>Visitors can choose a size from S, M, L, or XL and enter a quantity from 1 to 10 for the fictional $28 white T-shirt.</p></article>
+        <article class="case-feature"><span>02</span><h3>Product selection</h3><p>Visitors can choose a size from S, M, L, or XL and add the fictional $28 white T-shirt to the demo bag. The intended maximum is 20 shirts across the entire bag, including different sizes.</p></article>
         <article class="case-feature"><span>03</span><h3>Demo bag and order</h3><p>The page updates the bag and order summary, then creates a fictional order reference for the demo. The browser stores demo order history locally.</p></article>
         <article class="case-feature"><span>04</span><h3>Clear limits</h3><p>This is a classroom demonstration, not a real store. It does not take payment or collect personal information.</p></article>
       </div>
@@ -100,28 +100,19 @@
     </section>
 
     <section class="case-section">
-      <p class="eyebrow">05 / PEER FEEDBACK AND IMPROVEMENT</p>
-      <h2>Turn feedback into a specific change<span class="lime">.</span></h2>
-      <div class="case-two-col">
-        <p class="case-large">My peer reviewer liked the arcade-inspired direction and preferred Build A, but noticed that the cart allowed an unrealistically large quantity.</p>
-        <div class="case-copy">
-          <p>Victoria tested the size and quantity controls, cart totals, invalid quantity handling, demo checkout, and order history after a page reload. She suggested adding a maximum quantity so the demo could not accept thousands of shirts.</p>
-          <p>I responded by adding a limit of 10 shirts across the entire bag, including items in different sizes. The change was committed in the project repository. The updated behavior still needs a fresh peer retry and final manual verification, so I am not presenting those follow-up checks as completed.</p>
-          <p><a href="https://github.com/lekhasaravanakumar/is117-brand-studio/issues/7" target="_blank" rel="noopener noreferrer">Read Victoria's peer-review issue ↗</a> · <a href="https://github.com/lekhasaravanakumar/is117-brand-studio/blob/main/docs/midnight-arcade-review-4.md" target="_blank" rel="noopener noreferrer">Read the improvement record ↗</a></p>
-        </div>
+      <p class="eyebrow">05 / PROBLEM, SOLUTION, CHECK, AND CHANGE</p>
+      <h2>Improve the shopping experience<span class="lime">.</span></h2>
+      <div class="case-feature-grid">
+        <article class="case-feature"><span>01 / PROBLEM</span><h3>No quantity limit</h3><p>During peer review, Victoria found that the demo bag accepted an extremely large number of shirts. A shopper could add thousands of shirts instead of being stopped at a reasonable limit.</p></article>
+        <article class="case-feature"><span>02 / WORKING SOLUTION</span><h3>A complete shopping flow</h3><p>The storefront lets a shopper choose a size, add shirts to the bag, see the quantity and total, place a demo order, and find the saved order again after refreshing the page.</p></article>
+        <article class="case-feature"><span>03 / CHECK</span><h3>Test the order flow</h3><p>One browser test adds 2 size-M shirts, checks that the bag shows 2 and the total is $56, places the demo order, and refreshes the page to confirm the order reference and total are still in the order history.</p></article>
+        <article class="case-feature"><span>04 / WHAT CHANGED</span><h3>Set the limit to 20</h3><p>I changed the bag limit to 20 shirts total across all sizes and added a browser test that tries to add a 21st shirt. The code is committed to the main branch. The latest deployment check still needs to pass, so the live site and the new limit have not yet been confirmed.</p></article>
       </div>
-    </section>
-
-    <section class="case-section">
-      <p class="eyebrow">06 / CHECKS AND RESULTS</p>
-      <h2>Check that the interactions work<span class="lime">.</span></h2>
-      <div class="case-check-panel">
-        <div class="case-check-stat"><strong>7</strong><span>SERVER TESTS PASSED</span></div>
-        <div class="case-check-stat"><strong>16</strong><span>BROWSER TESTS PASSED</span></div>
-        <div class="case-check-stat"><strong>PASS</strong><span>FORMAT AND LINT CHECKS</span></div>
+      <div class="case-inline-links">
+        <a href="https://github.com/lekhasaravanakumar/is117-brand-studio/issues/7" target="_blank" rel="noopener noreferrer">View peer feedback ↗</a>
+        <a href="https://github.com/lekhasaravanakumar/is117-brand-studio/pull/8" target="_blank" rel="noopener noreferrer">View the quantity-limit change ↗</a>
+        <a href="https://github.com/lekhasaravanakumar/is117-brand-studio/actions" target="_blank" rel="noopener noreferrer">View project checks ↗</a>
       </div>
-      <p class="case-copy case-check-note">The recorded project check on December 3, 2026 used <code>npm run check</code>. Formatting and lint checks passed, along with 7 server tests and 16 browser tests. These automated checks provide evidence that the tested behavior worked; they do not prove that the site is a production e-commerce system or that every possible issue has been found.</p>
-      <p class="case-copy">The project also includes validation for size and quantity, an updated demo bag and total, a fictional order reference, and locally saved demo order history. No real transaction takes place.</p>
     </section>
 
     <section class="case-section">
